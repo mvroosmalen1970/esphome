@@ -6,7 +6,9 @@ sensor:
   - platform: wifi_signal
     name: "ventilator - WiFi Signal"
     update_interval: 120s
-  - platform: htu21d
+  - platform: aht10
+    variant: AHT20
+    address: 0x38
     temperature:
       name: "Badkamer Temperatuur"
     humidity:
