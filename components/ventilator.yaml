@@ -1,14 +1,6 @@
 i2c:
-  sda:
-    number: D2 # GPIO4 groen
-    mode:
-      input: true
-      pullup: true
-  scl:
-    number: D5 # GPIO14 blauw
-    mode:
-      input: true
-      pullup: true
+  sda: D2 # GPIO4 groen
+  scl: D5 # GPIO14 blauw
   frequency: 10kHz
   scan: true
 sensor:
