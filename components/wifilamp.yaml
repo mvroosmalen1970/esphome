@@ -1,0 +1,12 @@
+# PWM-uitgang op RX (GPIO3)
+output:
+  - platform: esp8266_pwm
+    pin: ${GPIO_pin}
+    frequency: 1000 Hz
+    id: pwm_output
+
+# Dimbare lamp gekoppeld aan de PWM-uitgang
+light:
+  - platform: monochromatic
+    name: "Dimmer"
+    output: pwm_output
