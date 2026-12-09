@@ -1,7 +1,7 @@
 i2c:
   sda: D2 # GPIO4 groen
   scl: D5 # GPIO14 blauw
-  frequency: 100kHz
+  frequency: 25kHz
   scan: true
 sensor:
   - platform: wifi_signal
